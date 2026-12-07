@@ -4,7 +4,7 @@
 body { margin: 0; font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif; background: var(--bg); color: var(--fg); }
 main { max-width: 680px; margin: 0 auto; padding: 48px 20px 64px; }
 header { display: flex; align-items: center; gap: 16px; margin-bottom: 28px; }
-header img { width: 72px; height: 72px; border-radius: 16px; }
+header img { width: 72px; height: 72px; border-radius: 16px; border: 1px solid var(--line); }
 h1 { font-size: 30px; margin: 0; } h2 { font-size: 20px; margin: 28px 0 8px; }
 .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 20px 22px; margin: 14px 0; }
 p, li { color: var(--fg); } .muted { color: var(--muted); } a { color: var(--accent); }
