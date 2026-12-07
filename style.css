@@ -1,0 +1,11 @@
+:root { --bg: #f6f3ee; --fg: #1d1f22; --muted: #5a5d63; --card: #fff; --line: #e3ddd3; --accent: #97450c; }
+@media (prefers-color-scheme: dark) { :root { --bg: #131210; --fg: #f2efe9; --muted: #a9a49b; --card: #1e1c19; --line: #35312c; --accent: #f2a764; } }
+* { box-sizing: border-box; }
+body { margin: 0; font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif; background: var(--bg); color: var(--fg); }
+main { max-width: 680px; margin: 0 auto; padding: 48px 20px 64px; }
+header { display: flex; align-items: center; gap: 16px; margin-bottom: 28px; }
+header img { width: 72px; height: 72px; border-radius: 16px; }
+h1 { font-size: 30px; margin: 0; } h2 { font-size: 20px; margin: 28px 0 8px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 20px 22px; margin: 14px 0; }
+p, li { color: var(--fg); } .muted { color: var(--muted); } a { color: var(--accent); }
+footer { margin-top: 32px; } footer a { margin-right: 16px; }
